@@ -1,3 +1,3 @@
-6e8fad0817fccb229db93de86f4764193df87c558c6260b946d496dd47d394ef  CodexPulse_0.1.7_x64-setup.exe
-c1aeaef308fd5062c1841afd30ee4ac3fe16d8d1da52da4ee27930ec203acf27  Codex-Pulse-0.1.7-windows-x64.zip
-11f90e0a483b3eb68b25068f9a73e4ac41f406efe082efce4ad8be97e19d707a  README.txt
+6ea2f4e2431430d948c629f1f56ac5e960942cf946329ea720243d2d0c48fc7d  CodexPulse_0.1.8_x64-setup.exe
+4c74a6c194575e805dacaabcfa7aa5dc0fcaad0b51f03b508d5d5df279333ccf  Codex-Pulse-0.1.8-windows-x64.zip
+113aee5ea8d90aa5091056fa099b5a5bf579acd4954484de22c8ec36e22eebff  README.txt
